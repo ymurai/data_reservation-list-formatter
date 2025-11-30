@@ -1,0 +1,11 @@
+{
+  "name": "email-parser",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node ../../../tests/unit/parser.test.js && node ../../../tests/unit/parser_gurunavi.test.js && node ../../../tests/unit/parser_tabelog_fullwidth.test.js && node ../../../tests/unit/pii.test.js && node ../../../tests/unit/parser_label_variant.test.js && node ../../../tests/unit/date_extraction.test.js"
+  }
+}

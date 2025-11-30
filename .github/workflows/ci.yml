@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install deps (gmail-watcher)
+        run: npm install --prefix src/functions/gmail-watcher
+
+      - name: Install deps (sheets-writer)
+        run: npm install --prefix src/functions/sheets-writer
+
+      - name: Install deps (email-parser)
+        run: npm install --prefix src/functions/email-parser
+
+      - name: Run unit tests (email-parser)
+        run: npm test --prefix src/functions/email-parser
+
+      - name: Run negative detection tests
+        run: node tests/unit/reservation_detection_negative.test.js
+
+      - name: Run integration test
+        run: node tests/integration/test-flow.js

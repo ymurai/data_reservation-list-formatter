@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Terraform
+infrastructure/terraform/.terraform/
+infrastructure/terraform/*.tfstate
+infrastructure/terraform/*.tfstate.backup
+infrastructure/terraform/.terraform.lock.hcl
+
+# GCP
+infrastructure/gcp/credentials.json
+*-key.json
+src/functions/gmail-watcher/gmail-credentials.json
+src/functions/gmail-watcher/gmail-token.json
+src/functions/sheets-writer/credentials.json
+**/credentials.json
+**/gmail-credentials.json
+**/gmail-token.json
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Manual draft (有料PDF用の原稿は公開しない場合)
+# docs/setup-guide/manual-draft/
+
+memo.txt

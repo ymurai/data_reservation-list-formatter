@@ -1,0 +1,14 @@
+{
+  "name": "gmail-watcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "@google-cloud/pubsub": "^4.0.0"
+  }
+}
